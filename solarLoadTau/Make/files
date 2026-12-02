@@ -1,0 +1,4 @@
+faceReflectingTau/faceReflectingTau.C
+solarLoadTau/solarLoadTau.C
+
+LIB = $(FOAM_USER_LIBBIN)/libsolarLoadTau

@@ -1,0 +1,12 @@
+**/Make/linux*/
+**/lnInclude/
+*.o
+*.so
+*.dep
+log*Make/linux*
+lnIn
+clude/
+*.o
+*.so
+*.dep
+log*
